@@ -72,7 +72,7 @@
 		"markdownlint-cli": "^0.27.1",
 		"node-fetch": "^3.2.3",
 		"nodemon": "^2.0.15",
-		"npm-check-updates": "^16.6.0",
+		"npm-check-updates": "^16.14.20",
 		"npm-package-arg": "^9.0.1",
 		"opencollective-postinstall": "^2.0.3",
 		"patch-package": "^6.4.7",
